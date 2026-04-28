@@ -75,8 +75,19 @@ python rename.py [資料夾路徑]
 ├── pdf2img.py          # PDF 轉圖片邏輯
 ├── pdf_cutter.py       # PDF 頁面裁切邏輯
 ├── rename.py           # 圖片批次重命名邏輯
-└── requirements.txt    # 依賴套件
+├── requirements.txt    # 依賴套件
+└── LICENSE             # 授權聲明
 ```
+
+## 依賴套件
+
+| 套件 | 用途 |
+|------|------|
+| [PyMuPDF](https://pymupdf.readthedocs.io/) | PDF 讀取、頁面轉圖、頁面提取 |
+
+## 授權
+
+本專案採用 [MIT License](LICENSE) 授權。
 
 ## 依賴套件
 
